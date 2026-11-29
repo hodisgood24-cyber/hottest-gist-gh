@@ -1,6 +1,48 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "kekeliverse-buy-a-bank-video",
+    "title": "KekeliVerse releases official video for \"Buy a Bank\"",
+    "cat": "News",
+    "by": "News desk",
+    "body": "New visuals just landed 🎬 KekeliVerse has released the official music video for \"Buy a Bank\".\n\nThe video takes a Renaissance-inspired direction, with ornate ivory-and-gold outfits and jewelled glasses. The song itself is about ownership and financial systems.\nSource: GhanaWeb",
+    "ts": 1795967698324,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/audio/KekeliVerse-signals-new-creative-era-with-cinematic-Buy-a-Bank-visual-2063564",
+    "images": [
+      "images/kekeliverse-buy-a-bank-video.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "rhythms-on-the-runway-2026-king-promise-performers",
+    "title": "King Promise, M.anifest and MzVee perform at Rhythms on the Runway 2026",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Music met fashion in Accra on Saturday, November 28, as Rhythms on the Runway held its 16th edition at the Grand Arena of the Accra International Conference Centre 🔥\n\nKing Promise, M.anifest, E.L, D-Black, MzVee and Lasmid were among the performers at the show, organised by Nineteen57 Events under the theme \"unbound\".\n\nAbout 14 designers showed their collections on a stage designed after the Larabanga Mosque, and amputee models also walked the runway.\nSource: GhanaWeb",
+    "ts": 1795967698324,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Inclusion-Culture-and-High-Fashion-What-you-missed-from-Rhythms-on-the-Runway-2026-2063551",
+    "images": [
+      "images/rhythms-on-the-runway-2026-king-promise-performers.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "frenchkiss-dj-house-nomination-ghana-dj-awards-2026",
+    "title": "FrenchKiss DJ earns house DJ nomination at 2026 Guinness Ghana DJ Awards",
+    "cat": "News",
+    "by": "News desk",
+    "body": "House music fans, here's one to watch 🎧 FrenchKiss DJ has earned a nomination in the house DJ category at the 2026 Guinness Ghana DJ Awards.\n\nThe other names in the race are Bhenzy, Master Que, TMSK DJ, B Frankie and DJ Shaggy. FrenchKiss DJ also holds a weekend house music residency at Sol.\n\nThe awards are set for December 4 at the Palms Convention Centre in Accra.\nSource: GhanaWeb",
+    "ts": 1795967698324,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/entertainment/FrenchKiss-DJ-nominated-for-Best-House-DJ-at-2026-Guinness-Ghana-DJ-Awards-2063519",
+    "images": [
+      "images/frenchkiss-dj-house-nomination-ghana-dj-awards-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "guinness-ghana-dj-awards-2026-tcl-watch-parties",
     "title": "TCL to host Ghana DJ Awards watch parties in Accra, Kumasi and Takoradi",
     "cat": "Events",
