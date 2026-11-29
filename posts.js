@@ -1,6 +1,35 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "guinness-ghana-dj-awards-2026-tcl-watch-parties",
+    "title": "TCL to host Ghana DJ Awards watch parties in Accra, Kumasi and Takoradi",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Can't make it to the DJ Awards venue? There's a watch party plan 📺 TCL is hosting viewing parties for the 2026 Guinness Ghana DJ Awards at Afriq Gardens in Accra, Los Barbados in Kumasi and Mouds Bar in Takoradi.\n\nThe awards take place on Friday, December 4, at the Palms Convention Centre in Accra under the theme \"ALL OUT\", with Jay Foley and Roselyn Feli as hosts.\n\nConfirmed performers include Empress Gifty, DJ Lord OTB, DJ Sly King, Kofi Mole, Merqury Quaye and Abochi. Tickets are GH¢200 for Regular and GH¢500 for VIP.\nSource: MyJoyOnline",
+    "ts": 1795935537038,
+    "link": "https://www.myjoyonline.com/tcl-to-host-ghana-dj-awards-watch-parties-in-kumasi-takoradi-accra/",
+    "images": [
+      "images/guinness-ghana-dj-awards-2026-tcl-watch-parties.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1796342400000
+  },
+  {
+    "id": "dj-sly-king-five-nominations-ghana-dj-awards-2026",
+    "title": "DJ Sly King says he is going for all five of his Ghana DJ Awards nominations",
+    "cat": "News",
+    "by": "News desk",
+    "body": "DJ Sly King wants the full set 🏆 He has five nominations at the 2026 Guinness Ghana DJ Awards and says he is going for all of them.\n\nHe is up for DJ of the Year, Best DJ (Greater Accra), Best Event DJ, Artiste Collaboration of the Year and Best Mobile DJ of the Year.\n\nSly King, who won DJ of the Year in 2025, will find out how he did at the ceremony on December 4 at the Palms Convention Centre in Accra.\nSource: GhanaWeb",
+    "ts": 1795935537038,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/entertainment/I-m-going-for-all-five-DJ-Sly-King-eyes-big-win-at-2026-Guinness-Ghana-DJ-Awards-2063504",
+    "images": [
+      "images/dj-sly-king-five-nominations-ghana-dj-awards-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "rama-blak-women-in-highlife-concert-dec-5",
     "title": "Rama Blak to celebrate women in highlife at \"Blackness I\" concert on December 5",
     "cat": "Events",
