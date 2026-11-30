@@ -1,6 +1,34 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "dh-the-fourmula-ii-ep",
+    "title": "D.H returns with four-track EP \"THE FOURMULA II\"",
+    "cat": "News",
+    "by": "News desk",
+    "body": "Fresh music for rap lovers 🎧 Ghanaian-British rapper and producer D.H is back with a four-track EP, \"THE FOURMULA II\". It is the second part of the series and comes a year after the first.\n\nThe tracks are \"My Space\", \"Pinterest\", \"Chosen One\" and \"Buss Am\", with production from SantoBeats, Jaytron, Beaticide and blackthugbt.\n\nD.H also wrote, mixed and mastered all four songs himself.\nSource: MyJoyOnline",
+    "ts": 1796021795684,
+    "link": "https://www.myjoyonline.com/d-h-returns-with-four-track-ep-the-fourmula-ii/",
+    "images": [
+      "images/dh-the-fourmula-ii-ep.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "chris-hesse-black-star-award-rhythms-on-da-runway",
+    "title": "Veteran cinematographer Rev. Dr. Chris Hesse receives Black Star Award",
+    "cat": "News",
+    "by": "News desk",
+    "body": "A big honour for a film legend 👏 Rev. Dr. Chris Hesse, 93, has accepted the Black Star Award at the 16th Rhythms On Da Runway, organised by Nineteen57 Events on Saturday, November 28.\n\nHesse was Dr. Kwame Nkrumah's personal photographer, and he is credited with secretly saving more than 1,300 film reels, over 200 hours of footage.\n\nHis story is the subject of the documentary \"The Eyes of Ghana\".\nSource: GhanaWeb",
+    "ts": 1796021795684,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Rev-Dr-Chris-Hesse-accepts-Black-Star-Award-at-Rhythms-On-Da-Runway-2063571",
+    "images": [
+      "images/chris-hesse-black-star-award-rhythms-on-da-runway.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "kekeliverse-buy-a-bank-video",
     "title": "KekeliVerse releases official video for \"Buy a Bank\"",
     "cat": "News",
