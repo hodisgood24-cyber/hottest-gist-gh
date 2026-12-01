@@ -1,6 +1,34 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "dr-oduro-clock-it-breastfeed-songs",
+    "title": "Dr Oduro releases \"Clock It\" and \"Breastfeed\" to promote healthy living",
+    "cat": "News",
+    "by": "News desk",
+    "body": "Music with a health message 🎶 Dr. Emmanuel Oduro, a Doctor of Pharmacy who also goes by Mr Oduro, has released two new songs, \"Clock It\" and \"Breastfeed\".\n\n\"Clock It\" puts the spotlight on healthy eating, with local foods and home-cooked meals. \"Breastfeed\" speaks about the benefits of breastfeeding.\n\nBoth songs came out within the past week, according to the report.\nSource: GhanaWeb",
+    "ts": 1796140550847,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/audio/Dr-Oduro-releases-Clock-It-and-Breastfeed-to-promote-healthy-living-2063925",
+    "images": [
+      "images/dr-oduro-clock-it-breastfeed-songs.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "bhenzy-house-dj-nomination-ghana-dj-awards-2026",
+    "title": "Bhenzy_thedj picks up house DJ nomination at Guinness Ghana DJ Awards",
+    "cat": "News",
+    "by": "News desk",
+    "body": "Another name in the house music race 🎧 DJ Bhenzy_thedj has earned a nomination for House Music DJ of the Year at the Guinness Ghana DJ Awards.\n\nIf you are following this category, keep his name on your list as the awards draw closer.\nSource: GhanaWeb",
+    "ts": 1796140550847,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/audio/Bhenzy-thedj-earns-nomination-for-House-Music-DJ-of-the-Year-at-the-Guinness-Ghana-DJ-Awards-2063775",
+    "images": [
+      "images/bhenzy-house-dj-nomination-ghana-dj-awards-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "dh-the-fourmula-ii-ep",
     "title": "D.H returns with four-track EP \"THE FOURMULA II\"",
     "cat": "News",
