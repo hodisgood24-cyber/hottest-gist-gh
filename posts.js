@@ -1,6 +1,48 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "black-sherif-spotify-wrapped-ghana-2026",
+    "title": "Black Sherif tops Spotify Wrapped 2026 in Ghana",
+    "cat": "Trending",
+    "by": "News desk",
+    "body": "Spotify Wrapped is here and Blacko is on top 🔥 Black Sherif is No. 1 on Ghana's Top Artists chart for 2026, which 3News reports is his fifth year in a row.\n\nHe also holds the top three songs with \"Sacrifice\", \"PopStar\" and \"Soma Obi\", while \"IRON BOY\" leads the albums chart. Kweku Smoke is third on the artists chart and Shatta Wale is fourth.\n\nMOLIY leads the list of most exported Ghanaian artists, and Spotify says streaming of Ghanaian music grew 79% year on year.\nSource: MyJoyOnline",
+    "ts": 1796280989621,
+    "link": "https://www.myjoyonline.com/black-sherif-dominates-ghanas-spotify-wrapped-2026/",
+    "images": [
+      "images/black-sherif-spotify-wrapped-ghana-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "gyakie-speak-new-single",
+    "title": "Gyakie shows off her rap side on new single \"Speak\"",
+    "cat": "Afrobeats",
+    "by": "News desk",
+    "body": "New Gyakie music 🎶 The singer has released a single called \"Speak\", and it lets her show off her rap ability and range.\n\nThe song was produced by ipapi.wav and is out on all major streaming platforms through Flip The Music.\nSource: MyJoyOnline",
+    "ts": 1796280989621,
+    "link": "https://www.myjoyonline.com/gyakie-showcases-versatility-on-new-single-speak/",
+    "images": [
+      "images/gyakie-speak-new-single.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "ewuraba-eesi-joy-single-dec-14",
+    "title": "Ewuraba Eesi returns with new gospel single \"Joy\" on December 14",
+    "cat": "Gospel",
+    "by": "News desk",
+    "body": "A gospel comeback is on the way 🙏 Ewuraba Eesi will release a new single, \"Joy\", on Monday, December 14.\n\nIt is her first official single in almost two years. The song is a lively praise tune made for the Christmas season.\nSource: MyJoyOnline",
+    "ts": 1796280989621,
+    "link": "https://www.myjoyonline.com/ewuraba-eesi-announces-musical-comeback-with-joy-on-december-14/",
+    "images": [
+      "images/ewuraba-eesi-joy-single-dec-14.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "dr-oduro-clock-it-breastfeed-songs",
     "title": "Dr Oduro releases \"Clock It\" and \"Breastfeed\" to promote healthy living",
     "cat": "News",
