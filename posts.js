@@ -1,6 +1,48 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "ko-jo-cue-shaker-for-my-brothers-concert-2026",
+    "title": "Ko-Jo Cue and Shaker thrill fans at For My Brothers Concert",
+    "cat": "Hiplife",
+    "by": "News desk",
+    "body": "A big night for rap fans 🎤 Ko-Jo Cue and Shaker performed at this year's For My Brothers Concert on Saturday, December 12, at the National Film and Television Institute (NAFTI) in Accra.\n\nThe theme was \"Pen & Paper\", and the pair ran through songs from their joint album \"Pen & Paper II\" alongside other favourites. Fans sang along.\n\nAratheJay, Kofi Mole, E.L and RCee also joined them on stage.\nSource: MyJoyOnline",
+    "ts": 1797177495126,
+    "link": "https://www.myjoyonline.com/ko-jo-cue-shaker-thrill-fans-at-for-my-brothers-concert-in-accra/",
+    "images": [
+      "images/ko-jo-cue-shaker-for-my-brothers-concert-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "reffa-2026-gala-nawi-best-picture",
+    "title": "\"NAWI: Dear Future Me\" wins best picture at REFFA 2026",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Film and music met in Accra on Saturday night 🎬 \"NAWI: Dear Future Me\" won best picture at the Regal Film Festival and Awards (REFFA) gala at The Palms Convention Center, while Gadede Segbefia was named most promising actor.\n\nStonebwoy and Flavour performed, and President John Mahama attended and gave a special address.\n\nThe festival opened on December 8. A full list of winners had not been published at the time of the report.\nSource: 3News",
+    "ts": 1797177495126,
+    "link": "https://3news.com/showbiz/art-design/reffa-awards-2026-winners",
+    "images": [
+      "images/reffa-2026-gala-nawi-best-picture.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "mahama-unused-film-fund-reffa-2026",
+    "title": "Mahama says GH¢20 million film fund is still unused",
+    "cat": "News",
+    "by": "News desk",
+    "body": "Filmmakers, this one is for you. Speaking at REFFA 2026, President John Mahama said the GH¢20 million set aside for the film industry is still sitting unused.\n\nHe also questioned whether the industry would be able to absorb a much bigger budget, using $250 million as an example, and named affordable financing as one of five priority areas for film.\nSource: Pulse Ghana",
+    "ts": 1797177495126,
+    "link": "https://www.pulse.com.gh/story/mahama-questions-film-industry-unused-20m-fund-2026121308470646767",
+    "images": [
+      "images/mahama-unused-film-fund-reffa-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "kwesi-arthur-wiggle-apple-music-ghana-no-1",
     "title": "Kwesi Arthur's \"Wiggle\" takes No. 1 on Apple Music Ghana",
     "cat": "Trending",
