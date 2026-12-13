@@ -1,6 +1,20 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "kwesi-arthur-wiggle-apple-music-ghana-no-1",
+    "title": "Kwesi Arthur's \"Wiggle\" takes No. 1 on Apple Music Ghana",
+    "cat": "Trending",
+    "by": "News desk",
+    "body": "Kwesi Arthur has a new No. 1 🔥 \"Wiggle\" went straight to the top of the Apple Music Ghana chart, ending a week-long run by Kweku Smoke's \"Bra\".\n\nThe song features O'Kenneth, Reggie, Jay Bahd, City Boy and Dusha Billions. It is part of \"DND\", a three-track release that came out on Friday, December 11, alongside \"Home\" and the title track.\n\nAll three songs were in the top five on Friday's chart. Kweku Smoke is still a big force, with 10 songs in the Top 20.\nSource: Pulse Ghana",
+    "ts": 1797145054752,
+    "link": "https://www.pulse.com.gh/story/kwesi-arthur-wiggle-apple-music-ghana-no-1-2026121218023343671",
+    "images": [
+      "images/kwesi-arthur-wiggle-apple-music-ghana-no-1.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "black-sherif-spotify-wrapped-ghana-2026",
     "title": "Black Sherif tops Spotify Wrapped 2026 in Ghana",
     "cat": "Trending",
