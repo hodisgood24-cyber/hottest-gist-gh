@@ -1,6 +1,49 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "gyakie-live-concert-returns-ghud-park-2026",
+    "title": "Gyakie Live returns with Fave, Amaarae and Moliy on stage",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Gyakie is back with her own show 🎶 After a three-year break, Gyakie Live returned at Ghud Park in Accra, with a stage design inspired by her album \"After Midnight\".\n\nThe guest list was stacked. MyJoyOnline names KiDi, Kuami Eugene, Samini, Kwabena Kwabena, Bisa Kdei, Lalid and Chayuta, and Nigerian singer Fave performed too.\n\nAmaarae made a surprise appearance, and so did Moliy and Mellisa together 🔥\nSource: MyJoyOnline",
+    "ts": 1797263855539,
+    "link": "https://www.myjoyonline.com/gyakie-returns-with-annual-concert-thrills-fans-at-gyakie-live/",
+    "images": [
+      "images/gyakie-live-concert-returns-ghud-park-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "citiuation-all-white-party-2026-dec-24",
+    "title": "KiDi, DopeNation and TiC set for Citiuation All White Party on December 24",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Christmas Eve plans, sorted 🎟️ The 2026 Citiuation All White Party is on Thursday, December 24, at La Palm Royal Beach Hotel in Accra. Gates open at 8pm, and the dress code is all white.\n\nKiDi, DopeNation, TiC, Perez Musik, the Nkyinkyim Band and DJ Abeiku are on the bill.\n\nTables for eight are listed at GH¢15,000 (Diamond) and GH¢18,000 (Platinum). The organisers, Channel One TV and Citi FM, say preparations are well advanced.\nSource: CitiNewsroom",
+    "ts": 1797263855539,
+    "link": "https://www.citinewsroom.com/2026/12/all-set-for-2026-citiuation-all-white-party-organisers/",
+    "images": [
+      "images/citiuation-all-white-party-2026-dec-24.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1798070400000
+  },
+  {
+    "id": "ayisi-a-konnekt-concert-accra-2026",
+    "title": "Ayisi headlines A-Konnekt Concert in Accra with Samini and Haye",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "A lively Saturday night in Accra 🎤 Ayisi headlined the A-Konnekt Concert at the Gold Coast Restaurant and Lounge on December 12.\n\nDancehall veteran Samini joined as a guest and delivered one of the highlights of the night, and singer Haye also performed.\nSource: MyJoyOnline",
+    "ts": 1797263855539,
+    "link": "https://www.myjoyonline.com/ayisi-takes-centre-stage-in-explosive-a-konnekt-concert/",
+    "images": [
+      "images/ayisi-a-konnekt-concert-accra-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "ko-jo-cue-shaker-for-my-brothers-concert-2026",
     "title": "Ko-Jo Cue and Shaker thrill fans at For My Brothers Concert",
     "cat": "Hiplife",
