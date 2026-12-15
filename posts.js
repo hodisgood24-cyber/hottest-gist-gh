@@ -1,6 +1,30 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "3news-top-10-ghanaian-albums-2026",
+    "title": "Kweku Smoke's NO DAYS OFF named Ghana's top album of 2026 in 3News list",
+    "cat": "News",
+    "by": "News desk",
+    "body": "3News has published its NOTED list of the top 10 Ghanaian albums of 2026 📀 Kweku Smoke's NO DAYS OFF takes No. 1. It is his seventh studio album, with 13 tracks, and all 13 songs landed on the Apple Music Ghana daily top 20 at the same time.\n\nO'Kenneth's CAME OF AGE is No. 2 and Black Sherif's SUN SHERIF EP is No. 3. Shatta Wale's African King (African Dancehall) is at No. 4, followed by Kofi Mole's 4 DA POPPIN' EP at No. 5 and Stonebwoy's TORCHER II at No. 6.\n\nAratheJay's CHRISTO DISCO, Kuami Eugene's Sweet Boy, KiDi's Where Do We Go From Here and Kwesi Arthur's Redemption Valley complete the top 10. The ranking uses plays counted on December 8 across Spotify, YouTube, Audiomack and Boomplay, plus Apple Music Ghana chart tracking and a newsroom vote.\nSource: 3News",
+    "ts": 1797349879168,
+    "link": "https://3news.com/showbiz/music/biggest-ghanaian-albums-2026",
+    "images": ["images/3news-top-10-ghanaian-albums-2026.jpg"],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "3news-top-100-ghanaian-songs-2026",
+    "title": "3News ranks the top 100 Ghanaian songs of 2026",
+    "cat": "Trending",
+    "by": "News desk",
+    "body": "The year-end lists are rolling in 🔥 3News has released its NOTED ranking of the top 100 Ghanaian songs of 2026, counted down from No. 100.\n\nKweku Smoke's \"Survivor\" sits at No. 20, Black Sherif's \"Expresso\" at No. 19 and O'Kenneth's \"PAIN III\" at No. 18. Further down, Stonebwoy's \"Wake Up\" is at No. 93 and Olivetheboy's \"Stopit\" featuring Medikal is at No. 100.\n\nThe list was published on December 14 alongside a companion ranking of the top 10 albums of the year.\nSource: 3News",
+    "ts": 1797349878168,
+    "link": "https://3news.com/showbiz/music/biggest-ghanaian-songs-2026",
+    "images": ["images/3news-top-100-ghanaian-songs-2026.jpg"],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "gyakie-live-concert-returns-ghud-park-2026",
     "title": "Gyakie Live returns with Fave, Amaarae and Moliy on stage",
     "cat": "Events",
