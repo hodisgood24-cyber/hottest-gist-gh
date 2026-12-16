@@ -1,6 +1,35 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "german-ambassador-2026-ghana-soundtrack",
+    "title": "German Ambassador's 2026 playlist puts 29 Ghana-linked songs in the spotlight",
+    "cat": "News",
+    "by": "News desk",
+    "body": "Germany's Ambassador to Ghana, Frederik Landshöft, has put together his soundtrack of the year 🎧 The playlist, \"Crossing Lines\", has 29 songs by Ghanaian and Ghana-linked artistes.\n\nSarkodie, Stonebwoy, Shatta Wale, Black Sherif, King Promise, Gyakie, Fameye and Kweku Smoke are among the names. It opens with Ebo Taylor's \"Love and Death\", and Sarkodie and Kweku Smoke's \"Major League\" is in there too.\n\nThe ambassador says it was a good year for Ghanaian music, at home, in Germany and around the world.\nSource: Pulse Ghana",
+    "ts": 1797436621351,
+    "link": "https://www.pulse.com.gh/story/29-ghanaian-songs-german-ambassador-2026-soundtrack-list-2026121611523070950",
+    "images": [
+      "images/german-ambassador-2026-ghana-soundtrack.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "national-theatre-kiddafest-returns-2026",
+    "title": "National Theatre brings back Kiddafest for children on December 17",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Parents, take note 🎭 The National Theatre in Accra is bringing back Kiddafest, its arts and culture festival for children, after a six-year break.\n\nIt opens on Thursday, December 17, with an official ceremony. This edition adds digital arts and spoken word to the traditional showcases.\nSource: Country Ghana News",
+    "ts": 1797436621350,
+    "link": "https://countryghana.com/blog/national-theatre-revives-kiddafest-after-six-year-hiatus/",
+    "images": [
+      "images/national-theatre-kiddafest-returns-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1797465600000
+  },
+  {
     "id": "mr-eazi-sugar-daddy-y2k-party-accra-2026",
     "title": "Mr Eazi celebrates new single \"Sugar Daddy\" with Y2K party in Accra",
     "cat": "Afrobeats",
