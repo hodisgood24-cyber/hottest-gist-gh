@@ -1,6 +1,34 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "mr-eazi-sugar-daddy-y2k-party-accra-2026",
+    "title": "Mr Eazi celebrates new single \"Sugar Daddy\" with Y2K party in Accra",
+    "cat": "Afrobeats",
+    "by": "News desk",
+    "body": "Mr Eazi took Accra back to the early 2000s 🎶 He celebrated his new single \"Sugar Daddy\" with a Y2K-themed party at Jamestown Coffee Company in Osu on Saturday, December 12. KiDi, King Promise and members of the DWP dance crew came through, with Kelvin DJ on the decks.\n\n\"Sugar Daddy\" came out on December 11. It blends Afrobeats with Colombian cumbia and reworks Totó la Momposina's \"Curura\", with Liya and Estherrr on backing vocals.\n\nMr Eazi also announced Detty Rave dates of December 27 and 28 🔥\nSource: CitiNewsroom",
+    "ts": 1797404263759,
+    "link": "https://www.citinewsroom.com/2026/12/mr-eazi-brings-y2k-magic-to-accra-with-sugar-daddy-party/",
+    "images": [
+      "images/mr-eazi-sugar-daddy-y2k-party-accra-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "ato-forson-black-sherif-creative-economy-2026",
+    "title": "Finance Minister asks Black Sherif to back the creative arts plan",
+    "cat": "News",
+    "by": "News desk",
+    "body": "Finance Minister Dr Cassiel Ato Forson says he has asked Black Sherif to \"lock in\" on the creative arts part of the government's New Economy plan 🎤 He shared a photo of the two of them on Tuesday.\n\nThe pillar covers tourism, culture and creative arts. In a video a day earlier, the minister spoke of a US$1 billion investment there, including a national theatre for Kumasi.\n\nHe also said he hopes to pull up at Black Sherif's Zaama Disco concert this festive season.\nSource: 3News",
+    "ts": 1797404263758,
+    "link": "https://3news.com/showbiz/music/ato-forson-black-sherif-new-economy",
+    "images": [
+      "images/ato-forson-black-sherif-creative-economy-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "3news-top-10-ghanaian-albums-2026",
     "title": "Kweku Smoke's NO DAYS OFF named Ghana's top album of 2026 in 3News list",
     "cat": "News",
