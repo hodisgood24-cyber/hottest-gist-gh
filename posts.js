@@ -1,6 +1,35 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "diaspora-homecoming-highlife-100-dec-20",
+    "title": "Pat Thomas, Kuami Eugene and M.anifest set for Diaspora Homecoming concert on December 20",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Highlife lovers, Sunday is looking sweet 🎶 Diaspora Homecoming 2026 takes over Black Star Square in Accra on December 20, as the climax of the Highlife @100 centenary celebrations.\n\nPat Thomas, Gyedu-Blay Ambolley, Rex Omar, M.anifest, Kuami Eugene, Ofori Amponsah, Kwabena Kwabena, Wutah, Epixode and Abiana are among the announced performers. There will also be fashion, poetry and a DJ session by Andy Dosty.\n\nThe event is organised by the Diaspora Affairs Office at the Office of the President with UNESCO Ghana, and it also marks International Migrants Day.\nSource: MyJoyOnline",
+    "ts": 1797523096760,
+    "link": "https://www.myjoyonline.com/daoop-unesco-partner-for-diaspora-homecoming-2026-on-sunday/",
+    "images": [
+      "images/diaspora-homecoming-highlife-100-dec-20.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1797724800000
+  },
+  {
+    "id": "adomako-nyamekye-asantehene-tribute-song",
+    "title": "Adomako Nyamekye presents new highlife tribute to the Asantehene at Manhyia",
+    "cat": "Highlife",
+    "by": "News desk",
+    "body": "Highlife veteran Adomako Nyamekye has a new song in honour of Otumfuo Osei Tutu II 👑 He presented it at Manhyia Palace in Kumasi on Wednesday, December 16, during the year's final Awukudae festival.\n\nThe \"Baatan Pa\" singer handed flash drives carrying the track to palace linguists and traditional divisions. Otumfuo thanked him and invited him to perform it live.\n\nThe song is expected to be out before the end of December.\nSource: 3News",
+    "ts": 1797523096759,
+    "link": "https://3news.com/showbiz/music/adomako-nyamekye-asantehene-tribute-song",
+    "images": [
+      "images/adomako-nyamekye-asantehene-tribute-song.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "made-in-taadi-free-concert-takoradi-2026",
     "title": "Kofi Kinaata's free Made in Taadi concert returns to Takoradi on December 19",
     "cat": "Events",
