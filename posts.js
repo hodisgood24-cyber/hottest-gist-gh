@@ -1,6 +1,36 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "made-in-taadi-free-concert-takoradi-2026",
+    "title": "Kofi Kinaata's free Made in Taadi concert returns to Takoradi on December 19",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Takoradi, get ready 🎤 Kofi Kinaata's Made in Taadi concert is back on Saturday, December 19, at the Takoradi Sports Club, with music from 7pm.\n\nKing Promise, Wendy Shay, Fameye and DopeNation headline. Gyakie, Joey B, King Paluta, Donzy, Shaker and Ko-Jo Cue are also on the bill, among others.\n\nEntry is free, but you have to register first. The show is being held with MoMo Fest.\nSource: News Ghana",
+    "ts": 1797490634515,
+    "link": "https://newsghana.com.gh/free-made-in-taadi-concert-returns-with-king-promise-wendy-shay/",
+    "images": [
+      "images/made-in-taadi-free-concert-takoradi-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1797638400000
+  },
+  {
+    "id": "el-d-black-first-joint-concert-2026",
+    "title": "E.L and D-Black set December 21 for their first joint concert",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Two rap names, one stage 🔥 E.L and D-Black will hold their first joint concert, \"I Spent the Night with D Black and EL\", on December 21.\n\nThey are using it to call for more unity in Ghana's music industry. \"One man can't push the Ghana music agenda. It has to be collective,\" D-Black said.\n\nThe pair also plan a tour next year to take their music beyond Ghana. The report did not give a venue or ticket details.\nSource: MyJoyOnline",
+    "ts": 1797490634514,
+    "link": "https://www.myjoyonline.com/ghanas-music-industry-needs-unity-not-division-e-l-d-black/",
+    "images": [
+      "images/el-d-black-first-joint-concert-2026.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1797811200000
+  },
+  {
     "id": "german-ambassador-2026-ghana-soundtrack",
     "title": "German Ambassador's 2026 playlist puts 29 Ghana-linked songs in the spotlight",
     "cat": "News",
