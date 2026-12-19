@@ -1,6 +1,35 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "stonebwoy-bhim-fest-11-legon-dec-24",
+    "title": "Stonebwoy takes BHIM Fest 11 to the University of Ghana Sports Stadium on December 24",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Christmas Eve plans sorted for dancehall and afrobeats fans 🎤 Stonebwoy says the 11th edition of BHIM Fest will take place on December 24 at the University of Ghana Sports Stadium in Legon.\n\nSpeaking in an interview, he explained that moving away from the Accra Sports Stadium is deliberate, as he wants to take the festival to different stadiums around the country. He wants the show to be safe, well organised, internationally competitive and good value for money.\n\nHe also teased an upcoming collaboration with Mr P of P-Square and Tanzania's Juma Jux, and promised \"bigger things, greater heights\" in 2027.\nSource: Pulse Ghana",
+    "ts": 1797695788519,
+    "link": "https://www.pulse.com.gh/story/stonebwoy-bhim-fest-2026-interview-legacy-2026121716093099644",
+    "images": [
+      "images/stonebwoy-bhim-fest-11-legon-dec-24.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1798070400000
+  },
+  {
+    "id": "pardikie-kronkron-new-gospel-single",
+    "title": "Gospel singer Pardikie drops third single \"Kronkron\"",
+    "cat": "Gospel",
+    "by": "News desk",
+    "body": "New worship music alert 🙏 Ghanaian gospel singer Pardikie has released her third single, \"Kronkron\", on Friday, December 18, and it is available on major streaming platforms.\n\nThe song follows her earlier releases \"Oka Ma Fo\" and \"Jehovah Overdo\". It is a faith and worship track, and she describes her music as a ministry.\n\nPardikie also works in corporate PR and communications.\nSource: ModernGhana",
+    "ts": 1797695788520,
+    "link": "https://www.modernghana.com/entertainment/85076/gospel-singer-pardikie-to-release-third-single.html",
+    "images": [
+      "images/pardikie-kronkron-new-gospel-single.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "diaspora-homecoming-highlife-100-dec-20",
     "title": "Pat Thomas, Kuami Eugene and M.anifest set for Diaspora Homecoming concert on December 20",
     "cat": "Events",
