@@ -1,6 +1,35 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "black-sherif-zaama-disco-2026-360-stage-legon",
+    "title": "Black Sherif turns Legon stadium into a 360-degree stage for Zaama Disco 2026",
+    "cat": "News",
+    "by": "News desk",
+    "body": "Zaama Disco did not come to play 🔥 Black Sherif's Sunday night show on December 20 at the University of Ghana Sports Stadium in Legon used a 360-degree set-up in the middle of the grounds, with four runway stages, so there was no real \"back\" of the stage.\n\nGiant LED screens, lights and steel structures surrounded the set, and performers rose into view from a hidden tunnel underneath. A tall tower linked to his song \"Expresso\" served as a raised stage.\n\nBlacko also took to the air, lifted above the stage by a crane.\nSource: GhanaWeb",
+    "ts": 1797868702825,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Inside-Black-Sherif-s-state-of-the-art-Zaama-Disco-stage-setup-that-left-fans-in-awe-2067006",
+    "images": [
+      "images/black-sherif-zaama-disco-2026-360-stage-legon.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "trey-songz-rhythm-and-brunch-accra-dec-22",
+    "title": "Trey Songz to headline Rhythm & Brunch R&B Edition in Accra on December 22",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "R&B lovers, clear your Tuesday 🎶 American singer Trey Songz is billed to headline the R&B Edition of Rhythm & Brunch on December 22 at La Palm Royal Beach Hotel in Accra.\n\nThe event is presented by Social Ghana Experiences. NewsGhana reports it is his first Ghana appearance in years, after a 2011 show here.\n\nHe is known for songs such as \"Can't Help but Wait\", \"Say Aah\" and \"Heart Attack\".\nSource: News Ghana",
+    "ts": 1797868702825,
+    "link": "https://newsghana.com.gh/trey-songz-to-headline-rhythm-brunch-rb-edition-in-accra/",
+    "images": [
+      "images/trey-songz-rhythm-and-brunch-accra-dec-22.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1797897600000
+  },
+  {
     "id": "stonebwoy-bhim-fest-11-legon-dec-24",
     "title": "Stonebwoy takes BHIM Fest 11 to the University of Ghana Sports Stadium on December 24",
     "cat": "Events",
