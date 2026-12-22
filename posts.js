@@ -1,6 +1,35 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "kk-fosu-kofi-nti-highlife-101-christmas-eve",
+    "title": "KK Fosu and Kofi Nti to headline Highlife 101 at BlackBerry Lounge on Christmas Eve",
+    "cat": "Highlife",
+    "by": "News desk",
+    "body": "Highlife fans, your Christmas Eve plan is sorted 🎺 KK Fosu and Kofi Nti will take the stage for \"Highlife 101: KK Fosu and Kofi Nti Live\" on Thursday, December 24 at 8:00 p.m. at BlackBerry Lounge in East Legon (Adisco House).\n\nThe night follows the opening edition on December 12, when Ofori Amponsah played more than 30 of his hits to a full house.\n\nThe festive run continues on December 25 with Adaha Dance Band at the Official All-White Christmas Party (GH₵200 per person), and Kwabena Kwabena returns on January 2, 2027. For tickets and reservations, call 020 198 5295 or 054 693 8788.\nSource: MyJoyOnline",
+    "ts": 1797954663930,
+    "link": "https://www.myjoyonline.com/kk-fosu-and-kofi-nti-headline-blackberry-lounges-christmas-eve-highlife-101/",
+    "images": [
+      "images/kk-fosu-kofi-nti-highlife-101-christmas-eve.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1798070400000
+  },
+  {
+    "id": "amaris-perbi-victory-song-celebrates-triumphs",
+    "title": "Dr Amaris Perbi's \"Victory\" celebrates everyday triumphs and Ghana's growing music scene",
+    "cat": "Gospel",
+    "by": "News desk",
+    "body": "Gospel musician and entrepreneur Dr Amaris Perbi is putting a spotlight on small wins and big ones with his song \"Victory\" 🙏 He says victory can mean recovering from illness, rebuilding after a setback, providing for your family or moving closer to a long-held dream.\n\nPerbi also credits the growth of Ghana's music industry to independently organised concerts, collaborations between artistes and stronger links between gospel and secular music. In his view, success should not be measured only by streams or chart positions.\n\nThough rooted in Christian faith, he says the message is meant for everyone.\nSource: MyJoyOnline",
+    "ts": 1797954663931,
+    "link": "https://www.myjoyonline.com/dr-amaris-perbis-victory-celebrates-everyday-triumphs-and-ghanas-music-industry/",
+    "images": [
+      "images/amaris-perbi-victory-song-celebrates-triumphs.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "black-sherif-zaama-disco-2026-360-stage-legon",
     "title": "Black Sherif turns Legon stadium into a 360-degree stage for Zaama Disco 2026",
     "cat": "News",
