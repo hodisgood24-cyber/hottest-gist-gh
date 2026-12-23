@@ -1,6 +1,21 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "taste-the-culture-2026-wizkid-stonebwoy-king-promise",
+    "title": "Wizkid, Stonebwoy and King Promise set for Taste the Culture 2026 in Accra",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Detty December just got a big headliner 🔥 Taste the Culture returns for its second edition on Sunday, December 27 at the El-Wak Sports Stadium in Accra, with Wizkid leading the bill.\n\nStonebwoy, King Promise, R2Bees, Wendy Shay, Kofi Mole and Saint Chicago are also billed, with more performers still to be announced. Gates open at 1:00 p.m. and the party runs late, with a food fair, an art festival and live bands on the day.\n\nThe first edition drew more than 10,000 people last December. This year's event is part of the Ghana Tourism Authority's \"December in GH\" campaign, and tickets are on tastetheculturegh.com.\nSource: MyJoyOnline",
+    "ts": 1798041095272,
+    "link": "https://www.myjoyonline.com/wizkid-stonebwoy-king-promise-to-headline-taste-the-culture-2026/",
+    "images": [
+      "images/taste-the-culture-2026-wizkid-stonebwoy-king-promise.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1798329600000
+  },
+  {
     "id": "kk-fosu-kofi-nti-highlife-101-christmas-eve",
     "title": "KK Fosu and Kofi Nti to headline Highlife 101 at BlackBerry Lounge on Christmas Eve",
     "cat": "Highlife",
