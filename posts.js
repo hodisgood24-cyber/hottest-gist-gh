@@ -1,6 +1,21 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "detty-rave-2026-two-nights-mr-eazi-accra",
+    "title": "Mr Eazi's Detty Rave goes two nights in Accra with a 15-plus DJ line-up",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Mr Eazi's Detty Rave is growing 🎧 The DJ-led festival will run for two nights for the first time, on Sunday, December 27 and Monday, December 28, at a secret spot called Location X in Accra. Ticket holders will get the exact venue on Christmas Eve.\n\nSunday leans towards Afro house, techno and Lagos underground sounds, with Bun Xapa, Azzi On The Beat, Laolu, VIVI909, Williamo, Shifa Ligero and Ghana's DJ Aroma. Monday is for Afrobeats, amapiano, hip-hop and R&B, with DJ Vyrusky, Bobby Nsenga, Jarreau Vandal, DJ Priyanka, AB Dollars, Kwamz Original and Biggi the DJ.\n\nMr Eazi's Choplife Soundsystem with DJ Edu is also on the bill. Each night has its own line-up and needs its own ticket, available at dettyrave.com.\nSource: GhanaWeb",
+    "ts": 1798095065739,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Detty-Rave-announces-15-DJ-line-up-for-2026-2067312",
+    "images": [
+      "images/detty-rave-2026-two-nights-mr-eazi-accra.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1798329600000
+  },
+  {
     "id": "taste-the-culture-2026-wizkid-stonebwoy-king-promise",
     "title": "Wizkid, Stonebwoy and King Promise set for Taste the Culture 2026 in Accra",
     "cat": "Events",
