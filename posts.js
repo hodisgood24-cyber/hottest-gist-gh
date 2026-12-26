@@ -1,6 +1,21 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "rick-ross-live-at-ace-nightclub-accra-christmas",
+    "title": "Rick Ross lights up ACE Nightclub in Accra on Christmas Day",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Detty December has another big name in town 🎤 American rapper Rick Ross headlined \"Rick Ross Live at ACE\" at ACE Nightclub in Labone, Accra, on Friday, December 25.\n\nThe star landed in Ghana earlier the same day and was welcomed by Adowa dancers, then rolled up in a Rolls-Royce. Tickets were listed at GH₵2,000 per person, with premium table packages also on offer.\n\nThe show is part of the club's festive programme and adds to the string of international acts booked for Accra this season.\nSource: GhanaWeb",
+    "ts": 1798300273068,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Detty-December-Watch-Rick-Ross-lights-up-ACE-Nightclub-2067598",
+    "images": [
+      "images/rick-ross-live-at-ace-nightclub-accra-christmas.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1798156800000
+  },
+  {
     "id": "detty-rave-2026-two-nights-mr-eazi-accra",
     "title": "Mr Eazi's Detty Rave goes two nights in Accra with a 15-plus DJ line-up",
     "cat": "Events",
