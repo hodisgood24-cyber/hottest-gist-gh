@@ -1,6 +1,49 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "promiseland-2026-king-promise-ghud-park-boxing-day",
+    "title": "King Promise's Promiseland festival moves to Boxing Day at GHUD Park",
+    "cat": "Events",
+    "by": "News desk",
+    "body": "Boxing Day plans sorted 🎤 King Promise hosted his Promiseland festival on Saturday, December 26 at GHUD Park, next to Accra Mall, with the show starting around 4pm.\n\nThe event was moved up from its original December 30 date. Shatta Wale was confirmed as a guest, and Kofi Kinaata, Kofi Mole, Moliy, AratheJay, Olivetheboy and Kojo Blak were announced on Christmas Eve, with DJ Phaphane on the decks. King Promise performs with a live band.\n\nOrganisers say purchases at the venue run on cashless wristbands, and they warned of heavy traffic around the Tetteh Quarshie interchange and Accra Mall.\nSource: News Ghana",
+    "ts": 1798354273173,
+    "link": "https://newsghana.com.gh/king-promise-hosts-promiseland-festival-in-accra-on-boxing-day/",
+    "images": [
+      "images/promiseland-2026-king-promise-ghud-park-boxing-day.jpg"
+    ],
+    "pin": false,
+    "status": "live",
+    "eventAt": 1798243200000
+  },
+  {
+    "id": "ghana-digital-music-wave-2026-lalid-cojo-rae-mickey-lux",
+    "title": "Lalid, Cojo Rae and Mickey Lux among Ghana's biggest online breakouts of 2026",
+    "cat": "Trending",
+    "by": "News desk",
+    "body": "Social media made some new stars this year 🔥 GhanaWeb's round-up of 2026's biggest online impact names Lalid, whose \"Matter\" went viral on TikTok and earned nominations for Best New Artiste and Best Hip-Hop Song at the Telecel Ghana Music Awards.\n\nCojo Rae's \"Iskoki\" reached No. 2 on Shazam Ghana, and he has passed 100,000 monthly Spotify listeners. Mickey Lux's \"VANITY\" came out on October 20, and Sarkodie has confirmed a remix.\n\nSaint Chicago's \"Hu Mpaare\" with Soorebia entered the Shazam Ghana Top 20 in November, while Gonaboy, Jubed and Awudi also make the list.\nSource: GhanaWeb",
+    "ts": 1798354273172,
+    "link": "https://www.ghanaweb.com/GhanaHomePage/entertainment/Ghana-s-Digital-Music-Wave-Artistes-who-made-the-biggest-online-impact-in-2026-2067606",
+    "images": [
+      "images/ghana-digital-music-wave-2026-lalid-cojo-rae-mickey-lux.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
+    "id": "pulse-list-ghanaian-hit-songs-2026-kweku-smoke-black-sherif",
+    "title": "Pulse picks the Ghanaian hit songs that ruled 2026, led by Kweku Smoke's \"Faith\"",
+    "cat": "Trending",
+    "by": "News desk",
+    "body": "Pulse Ghana has ranked the songs that defined the year 🎧 Kweku Smoke's \"Faith\" featuring Lasmid takes the top spot, followed by KiDi's \"Signature\" with Lasmid.\n\nKweku Smoke also holds No. 3 with \"Bra\" and No. 4 with \"Bombele\". Black Sherif's \"Jolle\" is fifth, and Kofi Mole's \"Balotelli (Supa)\", Lasmid's \"Biggest Nathaniel\" and Fameye's \"Gen Z\" also make the list.\n\nAraTheJay's \"Sumsum\" and \"Maticulous\" get honourable mentions.\nSource: Pulse Ghana",
+    "ts": 1798354273171,
+    "link": "https://www.pulse.com.gh/story/top-ghanaian-songs-2026-hit-list-2026122523454223101",
+    "images": [
+      "images/pulse-list-ghanaian-hit-songs-2026-kweku-smoke-black-sherif.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
     "id": "rick-ross-live-at-ace-nightclub-accra-christmas",
     "title": "Rick Ross lights up ACE Nightclub in Accra on Christmas Day",
     "cat": "Events",
