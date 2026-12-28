@@ -1,6 +1,20 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+      "id": "pulse-list-ghanaian-stars-international-stage-2026",
+      "title": "Six Ghanaian stars who made waves abroad in 2026",
+      "cat": "Trending",
+      "by": "News desk",
+      "body": "Ghana went global this year 🌍 Pulse's year-end list highlights Moliy, who won World Artist of the Year at the iHeartRadio Music Awards in Los Angeles and became the first Ghanaian nominated for Best Afrobeats Artist at the American Music Awards.\n\nStonebwoy sold out London's OVO Arena Wembley (12,500 capacity) for the first international BHIM Festival on August 15, while Sarkodie's Rapperholic sold out Royal Albert Hall on March 6. Black Sherif's \"Jolie\" entered the UK Official Afrobeats Chart at No. 20 in September.\n\nKing Ayisoba also earned a Grammy nomination with Rocky Dawuni for \"No Tradition, No Africa\" in Best African Music Performance, and fashion figure Nana Akua Addo was honoured at the Women's Choice Awards Africa.\nSource: Pulse Ghana",
+      "ts": 1798473078613,
+      "link": "https://www.pulse.com.gh/story/6-ghanaian-celebrities-international-stage-2026-2026122810541398626",
+      "images": [
+          "images/pulse-list-ghanaian-stars-international-stage-2026.jpg"
+      ],
+      "pin": false,
+      "status": "live"
+  },
+  {
     "id": "promiseland-2026-king-promise-ghud-park-boxing-day",
     "title": "King Promise's Promiseland festival moves to Boxing Day at GHUD Park",
     "cat": "Events",
