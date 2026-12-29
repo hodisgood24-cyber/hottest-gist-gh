@@ -1,6 +1,21 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+      "id": "stonebwoy-bhim-festival-2027-dates",
+      "title": "Stonebwoy locks in December 23 and 24 for BHIM Festival 2027",
+      "cat": "Events",
+      "by": "News desk",
+      "body": "Mark your calendars early 🗓️ Stonebwoy has announced that the next BHIM Festival will take place on Thursday, December 23 and Friday, December 24, 2027.\n\nHe shared the dates on X with a short video, a few days after this year's 11th edition at the University of Ghana Sports Stadium ran into Christmas morning. That show featured Kranium, R2Bees, Okese1, Yaw Tog and Larruso, and the festival also went abroad for the first time with a London date in August.\n\nNo venue or line-up has been named for 2027 yet.\nSource: 3News",
+      "ts": 1798527090852,
+      "link": "https://3news.com/showbiz/celebrities/bhim-festival-2027-dates-stonebwoy",
+      "images": [
+          "images/stonebwoy-bhim-festival-2027-dates.jpg"
+      ],
+      "pin": false,
+      "status": "live",
+      "eventAt": 1829520000000
+  },
+  {
       "id": "pulse-list-ghanaian-stars-international-stage-2026",
       "title": "Six Ghanaian stars who made waves abroad in 2026",
       "cat": "Trending",
