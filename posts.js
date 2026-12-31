@@ -1,6 +1,20 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+        "id": "apple-music-accra-top-25-ef-moon-me-gan-gan",
+        "title": "EF Moon's \"Me Gan Gan\" leads Apple Music's Accra Top 25",
+        "cat": "Trending",
+        "by": "News desk",
+        "body": "Accra's year-end soundtrack is out 🎧 Apple Music's Top 25 chart for the city, dated December 29, puts EF Moon's \"Me Gan Gan\" at No. 1, with Kofi Mole's \"BALOTELLI (SUPA)\" right behind it.\n\nKweku Smoke is the most visible name on the list with five songs, while Asake, Black Sherif, Blaqbonez, AlorG and MANAMEPEE also make the cut.\n\nThe playlist is refreshed daily, so the order can shift quickly.\nSource: Pulse Ghana",
+        "ts": 1798700135993,
+        "link": "https://www.pulse.com.gh/story/top-25-songs-trending-in-accra-apple-music-2026123010305378475",
+        "images": [
+              "images/apple-music-accra-top-25-ef-moon-me-gan-gan.jpg"
+        ],
+        "pin": false,
+        "status": "live"
+  },
+  {
       "id": "stonebwoy-bhim-festival-2027-dates",
       "title": "Stonebwoy locks in December 23 and 24 for BHIM Festival 2027",
       "cat": "Events",
