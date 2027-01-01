@@ -1,6 +1,20 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+      "id": "pulse-10-shows-concerts-ghana-2026",
+      "title": "Ten concerts that defined Ghana's live scene in 2026",
+      "cat": "Events",
+      "by": "News desk",
+      "body": "What a year for live music 🎤 Pulse Ghana has ranked ten shows that made headlines in 2026, from Shatta Wale's Shattafest at the Accra Sports Stadium to Stonebwoy's 11th BHIM Festival at the University of Ghana Sports Stadium.\n\nSarkodie took Rapperholic to Kumasi's Baba Yara Stadium for a second year, Wendy Shay's free Shay Concert was reported to draw over 65,000 people, and Kofi Kinaata's Made in Taadi in Takoradi was put at over 75,000.\n\nThe list also features Gyakie Live, Tidal Rave, Black Sherif's Zaama Disco, King Promise's Boxing Day Promiseland and KiDi's first flagship show, Crazy World.\nSource: Pulse Ghana",
+      "ts": 1798786239879,
+      "link": "https://www.pulse.com.gh/story/10-shows-concerts-headlines-ghana-2026-2026123113585011359",
+      "images": [
+            "images/pulse-10-shows-concerts-ghana-2026.jpg"
+      ],
+      "pin": false,
+      "status": "live"
+  },
+  {
         "id": "apple-music-accra-top-25-ef-moon-me-gan-gan",
         "title": "EF Moon's \"Me Gan Gan\" leads Apple Music's Accra Top 25",
         "cat": "Trending",
