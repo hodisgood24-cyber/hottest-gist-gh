@@ -1,6 +1,20 @@
 /* Your posts. See README.txt for how to add or edit them. */
 window.POSTS = [
   {
+    "id": "amisty-gh-musiga-most-promising-highlife",
+    "title": "Amisty GH crowned Most Promising Highlife Artist at MUSIGA Greater Accra Awards",
+    "cat": "Highlife",
+    "by": "News desk",
+    "body": "A fresh highlife name is getting his flowers 🎺 Amisty GH, real name Stephen Tetteh Opata, has been named Most Promising Highlife Artist of the Year at the 2026 MUSIGA Greater Accra End of Year Fundraising Dinner and Awards Ceremony.\n\nIt builds on a good run for the singer, who took the Discovery Artist of the Year prize at the same event in 2025. He hails from Somanya-Sawe in the Eastern Region, is based in Ashaiman-Katamanso and went full-time with music in 2021.\n\nAmisty GH has also been honoured at the Dangme Excellence Awards, and his songs include \"Abena Serwaa\" with Kofi B Jnr.\nSource: MyJoyOnline",
+    "ts": 1798818676675,
+    "link": "https://www.myjoyonline.com/amisty-gh-named-most-promising-highlife-artist-at-2026-musiga-greater-accra-awards/",
+    "images": [
+      "images/amisty-gh-musiga-most-promising-highlife.jpg"
+    ],
+    "pin": false,
+    "status": "live"
+  },
+  {
       "id": "pulse-10-shows-concerts-ghana-2026",
       "title": "Ten concerts that defined Ghana's live scene in 2026",
       "cat": "Events",
